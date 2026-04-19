@@ -1,0 +1,10 @@
+127.0.0.1 | 2026-04-19 18:42:44 | ¿Qué es la ingeniería de software? | A) Conjunto de actividades para desarrollar software de forma sistemática | CORRECTO
+127.0.0.1 | 2026-04-19 18:42:49 | ¿Qué es UML? | B) Lenguaje de modelado | CORRECTO
+127.0.0.1 | 2026-04-19 18:43:00 | ¿Qué representa el patrón MVC? | D) Modelo-Vista-Controlador | CORRECTO
+127.0.0.1 | 2026-04-19 18:43:04 | ¿Qué es un sprint en Scrum? | A) Un periodo fijo de trabajo para entregar incrementos | CORRECTO
+127.0.0.1 | 2026-04-19 18:43:07 | ¿Cuál es la finalidad del testing de software? | A) Reducir el tamaño del ejecutable | INCORRECTO
+127.0.0.1 | 2026-04-19 18:43:10 | ¿Qué es refactorizar? | D) Cambiar diseño del código sin alterar su comportamiento | CORRECTO
+127.0.0.1 | 2026-04-19 18:43:14 | ¿Qué es una prueba unitaria? | B) Prueba que verifica una pequeña parte del código aislada | CORRECTO
+127.0.0.1 | 2026-04-19 18:43:17 | ¿Qué es un repositorio Git? | C) Lugar donde se almacena código y su historial | CORRECTO
+127.0.0.1 | 2026-04-19 18:43:21 | ¿Qué significa 'continuous integration'? | D) Integrar cambios frecuentemente y automatizar builds | CORRECTO
+127.0.0.1 | 2026-04-19 18:43:25 | ¿Qué documento describe los requisitos de un sistema? | A) Especificación de requisitos | CORRECTO
